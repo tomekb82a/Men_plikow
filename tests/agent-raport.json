@@ -1,0 +1,47 @@
+{
+  "time": "2026-12-27 13:25:30",
+  "checks": [
+    {
+      "name": "widok 2 bez nakładania tarczy",
+      "ok": true,
+      "detail": "float=True dial=False"
+    },
+    {
+      "name": "hover pokazuje właściwości",
+      "ok": true,
+      "detail": "folder-a Rozmiar: 19 B Rozszerzenie: katalog Typ: dir Utworzony: 27.12.2026, 13:25:03 Zmie"
+    },
+    {
+      "name": "ruch jak w wodzie po ruchu myszy",
+      "ok": true,
+      "detail": "-4.6px -> 1.5px"
+    },
+    {
+      "name": "kółko myszy obraca foldery",
+      "ok": true,
+      "detail": "przesunięcie 76px"
+    },
+    {
+      "name": "klik otwiera folder",
+      "ok": true,
+      "detail": "C:\\\n›\nDATA_A\n›\nPLIKI\n›\ntests\n›\nfixture\n›\nfolder-a"
+    },
+    {
+      "name": "Backspace cofa",
+      "ok": true,
+      "detail": "C:\\\n›\nDATA_A\n›\nPLIKI\n›\ntests\n›\nfixture"
+    },
+    {
+      "name": "klik w plik otwiera podgląd 3/4",
+      "ok": true,
+      "detail": "szerokość 1200px"
+    },
+    {
+      "name": "brak błędów JS",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "passed": 8,
+  "total": 8
+}

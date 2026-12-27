@@ -1,0 +1,12 @@
+PLIKI-dane/
+dist/
+dist-nowa/
+build/
+__pycache__/
+*.pyc
+.venv/
+tools/
+bin/ts-proxy.exe
+tests/fixture/
+tests/agent-zrzuty/
+*.spec
